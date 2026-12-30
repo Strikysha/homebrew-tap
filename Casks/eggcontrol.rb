@@ -1,6 +1,6 @@
 cask "eggcontrol" do
   version "1.0.0"
-  sha256 "e0bc7dc97fff2be6333399a764186526ff6c49bd48feae8378845443c40620ce"
+  sha256 "77c483d08311b5b71041fcd42f6aed77889f4560f7a5b2c3d144c03f29204eb6"
 
   url "https://github.com/Strikysha/egg-mac-control/releases/download/v#{version}/EggControl-v#{version}-universal.zip"
   name "EggControl"
